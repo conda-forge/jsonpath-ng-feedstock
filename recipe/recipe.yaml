@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: jsonpath-ng
-  version: "1.16.0"
+  version: "1.17.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: a81066736e00d47d0c2b5c510d12b78d09b40fd1ec954e7beff1954a55606099
+  sha256: 779a24f77c1dce34ed24027afc24f27438e34b931ef40f85b768ea071ced24e9
 
 build:
   number: 0
